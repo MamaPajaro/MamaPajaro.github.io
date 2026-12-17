@@ -2,36 +2,49 @@
   "id": "/",
   "name": "Mama's Pájaro",
   "short_name": "Mama Pájaro",
-  "version": "3.1.0",
+  "version": "3.9.7",
+  "lang": "es-SV",
+  "dir": "ltr",
   "start_url": "https://mamapajaro.byethost8.com/",
-  "description": "Tienda en línea de artículos premium para aves en El Salvador.",
+  "scope": "https://mamapajaro.byethost8.com/",
+  "description": "Tienda en línea de artículos y nutrición natural premium para aves en El Salvador.",
   "categories": ["shopping", "lifestyle"],
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#fff0f3",
   "theme_color": "#ff9a9e",
-  
-  "display": "standalone",
+  "prefer_related_applications": false,
+
+  "display": "fullscreen",
   "display_override": [
     "window-controls-overlay",
+    "fullscreen",
     "standalone",
     "minimal-ui"
   ],
 
+  "launch_handler": {
+    "client_mode": ["navigate-existing", "auto"]
+  },
+  "handle_links": "preferred",
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+
   "icons": [
     {
-      "src": "https://mamapajaro.byethost8.com/assets/img/icon-192.png",
+      "src": "https://mamapajaro.github.io/assets/img/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://mamapajaro.byethost8.com/assets/img/icon-512.png",
+      "src": "https://mamapajaro.github.io/assets/img/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://mamapajaro.byethost8.com/assets/img/icon-maskable.png",
+      "src": "https://mamapajaro.github.io/assets/img/icon-maskable.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -71,16 +84,60 @@
 
   "shortcuts": [
     {
-      "name": "Ver Productos",
+      "name": "Catálogo de Productos",
       "short_name": "Productos",
+      "description": "Explorar alimentos y accesorios para aves",
       "url": "https://mamapajaro.byethost8.com/product",
-      "icons": [{ "src": "https://mamapajaro.byethost8.com/assets/img/icon-192.png", "sizes": "192x192" }]
+      "icons": [
+        {
+          "src": "https://mamapajaro.github.io/assets/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
     },
     {
-      "name": "Mi Perfil",
-      "short_name": "Perfil",
+      "name": "Ofertas y Promociones",
+      "short_name": "Ofertas",
+      "description": "Ver descuentos y promociones activas",
+      "url": "https://mamapajaro.byethost8.com/product?filter=ofertas",
+      "icons": [
+        {
+          "src": "https://mamapajaro.github.io/assets/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Mi Perfil y Pedidos",
+      "short_name": "Mi Perfil",
+      "description": "Consultar mis pedidos, facturas PDF y cuenta",
       "url": "https://mamapajaro.byethost8.com/profile",
-      "icons": [{ "src": "https://mamapajaro.byethost8.com/assets/img/icon-192.png", "sizes": "192x192" }]
+      "icons": [
+        {
+          "src": "https://mamapajaro.github.io/assets/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Envíos y Cobertura",
+      "short_name": "Envíos",
+      "description": "Zonas y horarios de entrega en El Salvador",
+      "url": "https://mamapajaro.byethost8.com/delivery",
+      "icons": [
+        {
+          "src": "https://mamapajaro.github.io/assets/img/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
     }
   ],
 
